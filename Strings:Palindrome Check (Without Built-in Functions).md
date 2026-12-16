@@ -32,3 +32,4 @@ else:
 
 
 
+A Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
